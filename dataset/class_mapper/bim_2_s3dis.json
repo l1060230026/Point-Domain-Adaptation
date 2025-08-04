@@ -1,0 +1,30 @@
+{"classes": ["wall", "floor", "chair", "sofa", "table", "door", "window", "bookcase", "ceiling", "beam", "column", "board"],
+ "src": {
+  "0": "ceiling",
+  "1": "floor",
+  "2": "wall",
+  "3": "beam",
+  "4": "column",
+  "5": "window",
+  "6": "door",
+  "7": "table",
+  "8": "chair",
+  "9": "sofa",
+  "10": "bookcase",
+  "11": "board"
+        },
+ "tar": {
+       "0": "ceiling",
+       "1": "floor",
+       "2": "wall",
+       "3": "beam",
+       "4": "column",
+       "5": "window",
+       "6": "door",
+       "7": "table",
+       "8": "chair",
+       "9": "sofa",
+       "10": "bookcase",
+       "11": "board"
+        }
+}
